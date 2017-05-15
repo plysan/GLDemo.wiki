@@ -1,7 +1,11 @@
 #### ClassicalMechanics: represent Newton's laws
 * void ClassicalMechanics.iterate(obj...): how list of object interact with each other in one time step
-#### RigidObject: object that cannot change shape
+#### Object: object that is rigid, or tightly related (e.g, intermolecular force)
 * vec position
+* vec shape_pos...
 * float mass
 * vec velocity
-#### Geometry: represent any geometry with one drawcall
+* vec5 rotate_vec: [vec3 rotate_arc, float rotate_theta, float rotate_speed]
+#### Geometry: represent any geometry you imagine
+* Object list...: ordered list
+* void genVertexArray(pos..., uv..., normal..., element_index..., etc): generate content for one drawcall
